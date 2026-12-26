@@ -18,6 +18,13 @@ FreelanceFinder brings project listings, applications, and client-freelancer wor
 - Exchange project messages through Socket.IO
 - Review users, projects, and applications through the admin interface
 
+## Project Achievements
+
+- Delivered distinct client, freelancer, and admin workflows in a single React application.
+- Implemented the core marketplace lifecycle: project posting, proposal/application handling, and project progress management.
+- Added real-time project chat using Socket.IO, with MongoDB persistence for application data.
+- Packaged the web client, API, and database for local startup with Docker Compose.
+
 ## Architecture
 
 | Component | Technologies | Responsibilities |
