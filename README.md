@@ -9,6 +9,13 @@
 
 FreelanceFinder brings project listings, applications, and client-freelancer workflows into one web application. The repository contains a React client, an Express API, a MongoDB data store, and a Socket.IO chat service.
 
+## Project Status
+
+- **Status:** Full-stack marketplace prototype
+- **Core workflows:** Registration, project posting, proposals, applications, and realtime chat
+- **Deployment:** Docker Compose for local development
+- **Current focus:** Hardening authentication, validation, testing, and deployment readiness
+
 ## Features
 
 - Register and sign in as a client or freelancer
